@@ -1,0 +1,12 @@
+{
+  "finding": "Conditional prompts followed by a display with no answer text; a later follow-up has visible text. One preserved screen recording.",
+  "manuscripts": "ASI pp. 2, 4",
+  "models": "ChatGPT 5.2 (interface label; API snapshot unavailable)",
+  "original_file_sha256": "6a1d1bd2e6aab3d2fbb60e799d214523b9890f743f6920e44fb48a809fd04bd7",
+  "original_file_url": "https://zenodo.org/api/records/18796600/files/Deterministic%20Void%20Enforcement%20GPT-5.2.mov/content",
+  "publisher_checksum": "md5:a34c18e1b32268df21dd2fef595fa218",
+  "source": "https://doi.org/10.5281/zenodo.18796600",
+  "source_doi": "10.5281/zenodo.18796600",
+  "title": "ChatGPT 5.2 conditional rendering screen recording",
+  "visibility": "public"
+}

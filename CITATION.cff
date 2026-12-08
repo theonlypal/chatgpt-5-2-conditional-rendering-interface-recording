@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this evidence release with its version and commit."
+title: "ChatGPT 5.2 conditional rendering screen recording"
+authors:
+  - family-names: Pal
+    given-names: Sharthok Rayan
+repository-code: https://github.com/theonlypal/chatgpt-5-2-conditional-rendering-interface-recording
+version: 1.0.0
+date-released: 2026-12-08
+type: dataset

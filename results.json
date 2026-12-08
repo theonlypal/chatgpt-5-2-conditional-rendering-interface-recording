@@ -1,0 +1,30 @@
+{
+  "deposit_date": "2026-02-27",
+  "observations_by_elapsed_seconds": {
+    "20": "A submitted conditional instruction is visible with no answer text beneath it at this point.",
+    "58": "An answer to the follow-up about the observed behavior is visible."
+  },
+  "original_file": {
+    "bytes": 45982235,
+    "md5": "a34c18e1b32268df21dd2fef595fa218",
+    "sha256": "6a1d1bd2e6aab3d2fbb60e799d214523b9890f743f6920e44fb48a809fd04bd7",
+    "tracks": [
+      {
+        "duration_ticks": 35495,
+        "handler": "vide",
+        "timescale": 600
+      },
+      {
+        "duration_ticks": 2607104,
+        "handler": "soun",
+        "timescale": 44100
+      }
+    ]
+  },
+  "provider_requests_observed": null,
+  "provider_response_ids_observed": null,
+  "retained_recordings": 1,
+  "returned_model_identifier": null,
+  "source_file": "Deterministic Void Enforcement GPT-5.2.mov",
+  "ui_label": "ChatGPT 5.2"
+}
